@@ -1,0 +1,25 @@
+SITE LAST KINDA VISUELS - dossier prêt pour Netlify
+
+CONTENU
+- index.html : la page du site
+- img/ : toutes les photos (jusqu'à 1800 px de large, bonne qualité) et le logo
+- videos/ : les 4 vidéos complètes (720 x 1280, avec le son) et leurs aperçus courts
+
+METTRE LE SITE EN LIGNE SUR NETLIFY
+1. Décompresse le zip sur ton ordinateur.
+2. Va sur app.netlify.com et ouvre ton site (startling-licorice-3d8ad0).
+3. Onglet « Deploys », puis glisse le dossier décompressé « last-kinda-visuels-site » dans la zone « Drag and drop your site output folder here ».
+4. Attends la fin du déploiement : ton adresse affiche la nouvelle version.
+Important : index.html doit se trouver à la racine du dossier glissé.
+
+VIDÉOS EN PLEINE QUALITÉ
+Pour des vidéos plus nettes, remplace les fichiers de videos/ (people.mp4, mike.mp4, friday.mp4, mood.mp4) par tes exports d'origine, en gardant EXACTEMENT les mêmes noms. Les petits fichiers « _prev » sont les aperçus qui tournent en boucle : ne les supprime pas.
+
+PHOTOS
+Pour remplacer une photo, garde le même nom de fichier dans img/.
+
+MODE ÉDITION
+Le bouton « Mode édition » (en bas à droite) permet de modifier les textes et d'ajouter des images, mais les modifications restent seulement dans le navigateur où elles sont faites. Pour que tout le monde les voie, ajoute les fichiers au dossier et demande à Claude de mettre la page à jour.
+
+ESPACE CLIENT
+Les codes d'accès sont à renseigner dans index.html, dans la ligne qui contient « const CODES », sous la forme 'CODE':'https://lien-de-livraison'.
